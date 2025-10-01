@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: swag-pom-test
+Version: 0.1.0
+Summary: Selenium POM test framework for Swag Labs
+Author: ICH
+Author-email: your_email@example.com
+Requires-Python: >=3.8
+Requires-Dist: pytest
+Requires-Dist: selenium

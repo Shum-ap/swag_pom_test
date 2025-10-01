@@ -1,0 +1,15 @@
+setup.cfg
+setup.py
+pages/__init__.py
+pages/cart_page.py
+pages/checkout_overview_page.py
+pages/checkout_page.py
+pages/inventory_page.py
+pages/login_page.py
+swag_pom_test.egg-info/PKG-INFO
+swag_pom_test.egg-info/SOURCES.txt
+swag_pom_test.egg-info/dependency_links.txt
+swag_pom_test.egg-info/requires.txt
+swag_pom_test.egg-info/top_level.txt
+tests/__init__.py
+tests/test_checkout.py
